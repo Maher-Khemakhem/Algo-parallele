@@ -1,0 +1,29 @@
+======================================================================
+RAPPORT DÉTAILLÉ D'ANALYSE DE PERFORMANCES
+======================================================================
+
+1. DONNÉES ANALYSÉES
+----------------------------------------
+• Fichier 1: 12/12 lignes valides
+• Fichier 2: 16/16 lignes valides
+
+2. RÉSULTATS PAR CATÉGORIE
+----------------------------------------
+       Catégorie    Méthode  Accélération_moy  Accélération_min  Accélération_max  Nombre_points
+Petites (N≤1500)      Blocs          1.523667             0.000             2.571              3
+Petites (N≤1500) Alternance          1.866667             0.000             3.600              3
+Grandes (N>1500)      Blocs          3.685000             3.355             4.000              3
+Grandes (N>1500) Alternance          3.656667             3.556             3.714              3
+
+3. CONCLUSIONS
+----------------------------------------
+• Petites matrices: Alternance recommandée
+• Grandes matrices: Blocs recommandée
+
+4. ALGORITHME DE DÉCISION
+----------------------------------------
+if (taille_matrice <= 1500) {
+    utiliser_methode_alternance();
+} else {
+    utiliser_methode_blocs();
+}

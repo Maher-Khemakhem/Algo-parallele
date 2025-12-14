@@ -1,0 +1,12 @@
+RAPPORT D'ANALYSE DES PERFORMANCES
+==================================================
+
+Données analysées:
+- Fichier 1: acceleration_vs_N.csv (11/12 lignes valides)
+- Fichier 2: acceleration_vs_threads.csv (16/16 lignes valides)
+
+Moyennes d'accélération:
+  Blocs: 3.20x (vs N), 2.91x (vs threads)
+  Alternance: 3.52x (vs N), 2.93x (vs threads)
+
+Recommandation: Choix dépend du cas d'utilisation

@@ -1,0 +1,14 @@
+============================================================
+RAPPORT D'ANALYSE DE PERFORMANCE
+============================================================
+
+GRAPHIQUES GÉNÉRÉS:
+- 2_graphiques_principaux.png
+
+RÉSUMÉ DES RÉSULTATS:
+Petites matrices (N≤1500): Alternance (+22.5%)
+Grandes matrices (N>1500): Blocs (+0.8%)
+
+RECOMMANDATION:
+if (N <= 1500) utiliser Alternance
+else utiliser Blocs
